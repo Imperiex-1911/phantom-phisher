@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.Python
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ML Models
+*.pkl
+*.h5
+ml-service/model.pkl
+ml-service/vectorizer.pkl
+
+# Misc
+.vercel
+.cache
