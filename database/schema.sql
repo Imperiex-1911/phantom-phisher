@@ -171,6 +171,10 @@ DROP POLICY IF EXISTS "Users can update own stats" ON user_stats;
 CREATE POLICY "Users can update own stats" ON user_stats
   FOR UPDATE USING (auth.uid() = user_id);
 
+DROP POLICY IF EXISTS "Users can insert own stats" ON user_stats;
+CREATE POLICY "Users can insert own stats" ON user_stats
+  FOR INSERT WITH CHECK (auth.uid() = user_id);
+
 -- RLS Policies for game_sessions
 DROP POLICY IF EXISTS "Users can view own sessions" ON game_sessions;
 CREATE POLICY "Users can view own sessions" ON game_sessions
